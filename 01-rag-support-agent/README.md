@@ -1,5 +1,7 @@
 # Testing a RAG support agent on 50 questions
 
+This is the code and data behind my post [The same AI agent scored 80% on one set of questions and 55% on another](https://lydiazhigmitova.substack.com/p/the-same-ai-agent-scored-80-on-one).
+
 A small agent answers questions about Wix, the website builder. It searches 6,221 help articles, reads the top three results of each search and writes an answer. I ran every question three times and marked every answer by hand.
 
 ## Results
