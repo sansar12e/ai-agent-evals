@@ -1,0 +1,4 @@
+google-genai==1.73.1
+httpx==0.28.1
+numpy==2.4.4
+openpyxl==3.1.5

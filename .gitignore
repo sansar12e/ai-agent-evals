@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+.env
+# Downloaded or built by the scripts
+wixqa-help-articles.jsonl
+wixqa-expert-questions.json
+*-vectors.npy
+query-vectors.json
