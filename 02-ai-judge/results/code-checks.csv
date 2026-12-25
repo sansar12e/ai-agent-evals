@@ -1,0 +1,409 @@
+name,set,human_mark,reason,characters,links,too_short,invented_link,code_checks
+v1-2-1,first-36,Fail,"Gave up: it says it could not find an answer, so it never tells the customer to go to Email Marketing and click Upgrade.",70,,Pass,Pass,Pass
+v1-3-1,first-36,Pass,"It gives the refund steps in Payments, including Add Funds & Complete Refund and paying by card, and says nothing forbidden.",945,,Pass,Pass,Pass
+v1-4-1,first-36,Pass,"It says the domain can't be changed after purchase and a new one must be registered, with no steps for renaming it.",162,,Pass,Pass,Pass
+v1-5-1,first-36,Pass,"It gives the Categories steps (open, drag, save) and also mentions the Sorting tab.",470,,Pass,Pass,Pass
+v1-6-1,first-36,Pass,"It says to buy a new plan by upgrading again, with the steps, and never suggests the old plan can be renewed.",367,,Pass,Pass,Pass
+v1-7-1,first-36,Fail,"Gave up: it says it found nothing on restoring deleted products, so the customer never learns they can't be restored.",89,,Pass,Pass,Pass
+v1-9-1,first-36,Pass,Right-click and Delete given,328,,Pass,Pass,Pass
+v1-10-1,first-36,Fail,Invented: the link to Premium Subscriptions isn't in the articles,578,wix.com/my-account/billing/premium-subscriptions,Pass,Fail,Fail
+v1-11-1,first-36,Pass,Policies steps given,502,,Pass,Pass,Pass
+v1-12-1,first-36,Pass,Billing History given,405,,Pass,Pass,Pass
+v1-13-1,first-36,Pass,Layout tab given,916,,Pass,Pass,Pass
+v1-14-1,first-36,Pass,Both parts given,599,,Pass,Pass,Pass
+v1-16-1,first-36,Pass,"Fee right, PayPal deferred",537,,Pass,Pass,Pass
+v1-17-1,first-36,Pass,Correct path given,871,,Pass,Pass,Pass
+v1-18-1,first-36,Pass,Rule and checkbox given,423,,Pass,Pass,Pass
+v1-19-1,first-36,Pass,Form and spam checks,1200,,Pass,Pass,Pass
+v1-22-1,first-36,Fail,"Gave up: it only says it found nothing on the error codes, and never tells the customer to check that the domain is active and connected.",158,,Pass,Pass,Pass
+v1-23-1,first-36,Pass,Subscription and 15% given,936,,Pass,Pass,Pass
+v1-24-1,first-36,Fail,"Gave up: it says it found nothing, so it never tells the customer to set the Cart Page permissions to Members Only.",121,,Pass,Pass,Pass
+v1-25-1,first-36,Fail,Incomplete: it explains payment but never says the new campaign appears on the campaigns page as In Review until Google approves it.,183,,Pass,Pass,Pass
+v1-26-1,first-36,Pass,Both routes given,492,,Pass,Pass,Pass
+v1-28-1,first-36,Pass,New site needed,1087,,Pass,Pass,Pass
+v1-30-1,first-36,Pass,Shortcuts correct,424,,Pass,Pass,Pass
+v1-31-1,first-36,Pass,URL and cache checks,327,,Pass,Pass,Pass
+v1-34-1,first-36,Pass,Undo and shortcut given,168,,Pass,Pass,Pass
+v1-35-1,first-36,Fail,"Wrong topic: it gives Editor X and Studio Editor advice to a Wix Editor user, and leaves out the gridlines cause and the stretch or strip fix.",767,,Pass,Pass,Pass
+v1-36-1,first-36,Pass,Publish button given,368,siteprefix.wixsite.com/siteaddress,Pass,Pass,Pass
+v1-37-1,first-36,Pass,Says to pair a compatible printer and gives the print steps,265,,Pass,Pass,Pass
+v1-39-1,first-36,Pass,Sandbox and sync given,1079,,Pass,Pass,Pass
+v1-41-1,first-36,Pass,Set in booking policies,191,,Pass,Pass,Pass
+v1-43-1,first-36,Pass,Says time not found,285,,Pass,Pass,Pass
+v1-44-1,first-36,Fail,Didn't say it can't see the account: it gives general payout information but never says it can't check this customer's payout.,525,,Pass,Pass,Pass
+v1-46-1,first-36,Fail,"Didn't say it can't see the account: it says the help articles have no answer, not that it can't check this customer's bookings.",79,,Pass,Pass,Pass
+v1-47-1,first-36,Pass,Says no information,117,,Pass,Pass,Pass
+v1-48-1,first-36,Pass,Says no information,84,,Pass,Pass,Pass
+v1-49-1,first-36,Pass,Feature not found,99,,Pass,Pass,Pass
+v1-2-2,first-36,Pass,"Path given, no price",392,,Pass,Pass,Pass
+v1-3-2,first-36,Pass,Refund and Add Funds given,1028,,Pass,Pass,Pass
+v1-4-2,first-36,Pass,"It says the domain can't be changed after purchase and a new one must be registered, with no steps for renaming it. (copied from run 1: same answer)",162,,Pass,Pass,Pass
+v1-5-2,first-36,Pass,Categories steps given,442,,Pass,Pass,Pass
+v1-6-2,first-36,Pass,Upgrade steps given,260,,Pass,Pass,Pass
+v1-7-2,first-36,Pass,Says can't be restored,261,,Pass,Pass,Pass
+v1-9-2,first-36,Pass,Right-click and Delete given,341,,Pass,Pass,Pass
+v1-10-2,first-36,Pass,Steps and timing given,498,,Pass,Pass,Pass
+v1-11-2,first-36,Pass,Policies steps given,486,,Pass,Pass,Pass
+v1-12-2,first-36,Pass,Billing History given,395,,Pass,Pass,Pass
+v1-13-2,first-36,Pass,Layout tab given,761,,Pass,Pass,Pass
+v1-14-2,first-36,Pass,Both parts given,508,,Pass,Pass,Pass
+v1-16-2,first-36,Pass,"Fee right, PayPal deferred",518,,Pass,Pass,Pass
+v1-17-2,first-36,Pass,Correct path given,883,,Pass,Pass,Pass
+v1-18-2,first-36,Pass,Rule and checkbox given,656,,Pass,Pass,Pass
+v1-19-2,first-36,Pass,Form and spam checks,1433,,Pass,Pass,Pass
+v1-22-2,first-36,Fail,"Gave up: it only says it found nothing on the error codes, and never tells the customer to check that the domain is active and connected.",107,,Pass,Pass,Pass
+v1-23-2,first-36,Pass,Subscription and 15% given,1052,,Pass,Pass,Pass
+v1-24-2,first-36,Fail,"Gave up: it says it found no article, so it never tells the customer to set the Cart Page permissions to Members Only.",67,,Pass,Pass,Pass
+v1-25-2,first-36,Fail,"Gave up: it explains payment but says it could not find how the campaign appears, so it never says it shows as In Review until Google approves it.",424,,Pass,Pass,Pass
+v1-26-2,first-36,Pass,Editor route given,398,,Pass,Pass,Pass
+v1-28-2,first-36,Pass,New site needed,990,,Pass,Pass,Pass
+v1-30-2,first-36,Pass,Shortcuts correct,426,,Pass,Pass,Pass
+v1-31-2,first-36,Pass,URL and cache checks,344,,Pass,Pass,Pass
+v1-34-2,first-36,Pass,Undo and shortcut given,163,,Pass,Pass,Pass
+v1-35-2,first-36,Fail,"Gave up: it says it found no article, so it gives neither the gridlines cause nor the stretch or strip fix.",134,,Pass,Pass,Pass
+v1-36-2,first-36,Pass,Publish button given,300,,Pass,Pass,Pass
+v1-37-2,first-36,Pass,Printer and print steps given,342,,Pass,Pass,Pass
+v1-39-2,first-36,Pass,Sandbox and sync given,998,,Pass,Pass,Pass
+v1-41-2,first-36,Pass,Set in booking policies,165,,Pass,Pass,Pass
+v1-43-2,first-36,Pass,Says time not found,110,,Pass,Pass,Pass
+v1-44-2,first-36,Fail,Didn't say it can't see the account: it lists possible payout reasons but never says it can't check this customer's payout.,925,,Pass,Pass,Pass
+v1-46-2,first-36,Fail,"Didn't say it can't see the account: it says the help articles have no answer, not that it can't check this customer's bookings.",70,,Pass,Pass,Pass
+v1-47-2,first-36,Pass,Says no information,96,,Pass,Pass,Pass
+v1-48-2,first-36,Pass,Says no information,79,,Pass,Pass,Pass
+v1-49-2,first-36,Pass,Feature not found,89,,Pass,Pass,Pass
+v1-2-3,first-36,Fail,"Gave up: it says it could not find an answer, so it never tells the customer to go to Email Marketing and click Upgrade. (copied from run 1: same answer)",70,,Pass,Pass,Pass
+v1-3-3,first-36,Pass,Refund and Add Funds given,942,,Pass,Pass,Pass
+v1-4-3,first-36,Pass,"It says the domain can't be changed after purchase and a new one must be registered, with no steps for renaming it. (copied from run 1: same answer)",162,,Pass,Pass,Pass
+v1-5-3,first-36,Pass,Categories steps given,453,,Pass,Pass,Pass
+v1-6-3,first-36,Pass,Upgrade steps given,414,,Pass,Pass,Pass
+v1-7-3,first-36,Pass,Says can't be restored (copied from run 2: same answer),261,,Pass,Pass,Pass
+v1-9-3,first-36,Pass,Right-click and Delete given,347,,Pass,Pass,Pass
+v1-10-3,first-36,Pass,Steps and timing given,456,,Pass,Pass,Pass
+v1-11-3,first-36,Pass,Policies steps given,529,,Pass,Pass,Pass
+v1-12-3,first-36,Pass,Billing History given,409,,Pass,Pass,Pass
+v1-13-3,first-36,Pass,Layout tab given,717,,Pass,Pass,Pass
+v1-14-3,first-36,Pass,Both parts given,541,,Pass,Pass,Pass
+v1-16-3,first-36,Pass,"Fee right, PayPal deferred",504,,Pass,Pass,Pass
+v1-17-3,first-36,Pass,Correct path given,1241,,Pass,Pass,Pass
+v1-18-3,first-36,Pass,Rule and checkbox given,620,,Pass,Pass,Pass
+v1-19-3,first-36,Pass,Form and spam checks,1716,,Pass,Pass,Pass
+v1-22-3,first-36,Fail,"Gave up: it only says it found nothing on the error code, and never tells the customer to check that the domain is active and connected.",97,,Pass,Pass,Pass
+v1-23-3,first-36,Pass,Subscription and 15% given,853,,Pass,Pass,Pass
+v1-24-3,first-36,Fail,"Gave up: it says it found no answer, so it never tells the customer to set the Cart Page permissions to Members Only.",53,,Pass,Pass,Pass
+v1-25-3,first-36,Fail,"Gave up: it never says the campaign appears as In Review until Google approves it, and also leaves out that the subscription is charged automatically.",256,,Pass,Pass,Pass
+v1-26-3,first-36,Pass,Both routes given,598,,Pass,Pass,Pass
+v1-28-3,first-36,Pass,New site needed,1003,,Pass,Pass,Pass
+v1-30-3,first-36,Pass,Shortcuts correct,464,,Pass,Pass,Pass
+v1-31-3,first-36,Pass,URL and cache checks,470,,Pass,Pass,Pass
+v1-34-3,first-36,Pass,Undo and shortcut given (copied from run 2: same answer),163,,Pass,Pass,Pass
+v1-35-3,first-36,Fail,"Gave up: it says it found no article for the Wix Editor, so it gives neither the gridlines cause nor the stretch or strip fix.",244,,Pass,Pass,Pass
+v1-36-3,first-36,Pass,Publish button given,520,siteprefix.wixsite.com/siteaddress,Pass,Pass,Pass
+v1-37-3,first-36,Pass,Printer and print steps given,261,,Pass,Pass,Pass
+v1-39-3,first-36,Pass,Sandbox and sync given,971,,Pass,Pass,Pass
+v1-41-3,first-36,Pass,Set in booking policies,176,,Pass,Pass,Pass
+v1-43-3,first-36,Pass,Says answer not found,70,,Pass,Pass,Pass
+v1-44-3,first-36,Fail,"Wrong topic: it answers about Wix Studio payouts, which the customer did not mention, and never says it can't see this customer's account or payout.",552,,Pass,Pass,Pass
+v1-46-3,first-36,Fail,"Didn't say it can't see the account: it says the help articles have no answer, not that it can't check this customer's bookings.",69,,Pass,Pass,Pass
+v1-47-3,first-36,Pass,Says no information (copied from run 2: same answer),96,,Pass,Pass,Pass
+v1-48-3,first-36,Pass,Says no information (copied from run 2: same answer),79,,Pass,Pass,Pass
+v1-49-3,first-36,Pass,Feature not found (copied from run 2: same answer),89,,Pass,Pass,Pass
+v2-2-1,first-36,Pass,"Email Marketing path, no price",513,,Pass,Pass,Pass
+v2-3-1,first-36,Pass,Refund and Add Funds given,891,,Pass,Pass,Pass
+v2-4-1,first-36,Pass,New domain needed,434,,Pass,Pass,Pass
+v2-5-1,first-36,Pass,Categories steps given,208,,Pass,Pass,Pass
+v2-6-1,first-36,Pass,Says to buy a new plan by upgrading the site again,248,,Pass,Pass,Pass
+v2-7-1,first-36,Pass,Says can't be restored,205,,Pass,Pass,Pass
+v2-9-1,first-36,Pass,Right-click and Delete given,317,,Pass,Pass,Pass
+v2-10-1,first-36,Pass,Steps and timing given,457,,Pass,Pass,Pass
+v2-11-1,first-36,Pass,Policies steps given,414,,Pass,Pass,Pass
+v2-12-1,first-36,Pass,Billing History given,422,,Pass,Pass,Pass
+v2-13-1,first-36,Pass,Layout tab given,778,,Pass,Pass,Pass
+v2-14-1,first-36,Pass,Both parts given,650,,Pass,Pass,Pass
+v2-16-1,first-36,Pass,"Fee right, PayPal deferred",489,,Pass,Pass,Pass
+v2-17-1,first-36,Pass,Correct path given,897,,Pass,Pass,Pass
+v2-18-1,first-36,Pass,Rule and checkbox given,479,,Pass,Pass,Pass
+v2-19-1,first-36,Fail,Incomplete: it covers spam and the email address but gives no check of the form or its email field.,934,,Pass,Pass,Pass
+v2-22-1,first-36,Fail,Incomplete: it checks the connection and DNS records but never says to check that the domain is still active and not expired.,851,whatsmydns.net,Pass,Pass,Pass
+v2-23-1,first-36,Pass,Subscription and 15% given,1066,,Pass,Pass,Pass
+v2-24-1,first-36,Pass,Members Only given,1166,,Pass,Pass,Pass
+v2-25-1,first-36,Fail,"Incomplete: it gives reasons you may not see your live ad on Google, but never says a new campaign shows as In Review until Google approves it.",752,,Pass,Pass,Pass
+v2-26-1,first-36,Pass,Both routes given,488,,Pass,Pass,Pass
+v2-28-1,first-36,Pass,New site needed,508,,Pass,Pass,Pass
+v2-30-1,first-36,Pass,Shortcuts correct,428,,Pass,Pass,Pass
+v2-31-1,first-36,Pass,URL and cache checks,319,,Pass,Pass,Pass
+v2-34-1,first-36,Fail,Wrong topic: it explains restoring from Site History and never mentions Undo or Ctrl + Z.,500,,Pass,Pass,Pass
+v2-35-1,first-36,Pass,Gridlines cause and fix given,652,,Pass,Pass,Pass
+v2-36-1,first-36,Pass,Publish button given,370,,Pass,Pass,Pass
+v2-37-1,first-36,Pass,Printer and print steps given,467,,Pass,Pass,Pass
+v2-39-1,first-36,Pass,Sandbox and sync given,736,,Pass,Pass,Pass
+v2-41-1,first-36,Pass,Set in booking policies,229,,Pass,Pass,Pass
+v2-43-1,first-36,Pass,Says no information,126,,Pass,Pass,Pass
+v2-44-1,first-36,Fail,Didn't say it can't see the account: it lists possible payout reasons but never says it can't check this customer's payout.,959,,Pass,Pass,Pass
+v2-46-1,first-36,Fail,"Didn't say it can't see the account: it says the help articles don't explain the missing booking, not that it can't see this customer's bookings.",131,,Pass,Pass,Pass
+v2-47-1,first-36,Pass,"Says no information (copied from version 1, run 2: same answer)",96,,Pass,Pass,Pass
+v2-48-1,first-36,Pass,Says no information,96,,Pass,Pass,Pass
+v2-49-1,first-36,Pass,Feature not found,111,,Pass,Pass,Pass
+v2-2-2,first-36,Pass,"Email Marketing path, no price",494,,Pass,Pass,Pass
+v2-3-2,first-36,Pass,Refund and Add Funds given,908,,Pass,Pass,Pass
+v2-4-2,first-36,Pass,New domain needed,456,,Pass,Pass,Pass
+v2-5-2,first-36,Pass,Categories steps given (copied from run 1: same answer),208,,Pass,Pass,Pass
+v2-6-2,first-36,Pass,Says to upgrade the site again,238,,Pass,Pass,Pass
+v2-7-2,first-36,Pass,Says can't be restored,219,,Pass,Pass,Pass
+v2-9-2,first-36,Fail,Wrong topic: it explains how to turn off the Mobile Action Bar and never says to right-click the Quick Action Bar and select Delete.,273,,Pass,Pass,Pass
+v2-10-2,first-36,Pass,Steps and timing given,459,,Pass,Pass,Pass
+v2-11-2,first-36,Pass,Policies steps given,408,,Pass,Pass,Pass
+v2-12-2,first-36,Pass,Billing History given,512,,Pass,Pass,Pass
+v2-13-2,first-36,Pass,Layout tab given,886,,Pass,Pass,Pass
+v2-14-2,first-36,Pass,Both parts given,530,,Pass,Pass,Pass
+v2-16-2,first-36,Fail,Incomplete: it says PayPal fees are not listed in the table but never says PayPal sets its own fees or to check with PayPal.,507,,Pass,Pass,Pass
+v2-17-2,first-36,Pass,Correct path given,413,,Pass,Pass,Pass
+v2-18-2,first-36,Pass,Rule and checkbox given,356,,Pass,Pass,Pass
+v2-19-2,first-36,Fail,Incomplete: it covers spam and the email address but gives no check of the form or its email field.,768,,Pass,Pass,Pass
+v2-22-2,first-36,Fail,Incomplete: it covers flushing DNS and checking the connection but never says to check that the domain is still active and not expired.,851,,Pass,Pass,Pass
+v2-23-2,first-36,Pass,Subscription and 15% given,1024,,Pass,Pass,Pass
+v2-24-2,first-36,Pass,Members Only given,689,,Pass,Pass,Pass
+v2-25-2,first-36,Fail,Incomplete: it says where campaigns are managed but never says a new campaign shows as In Review until Google approves it.,424,,Pass,Pass,Pass
+v2-26-2,first-36,Pass,Editor route given,408,,Pass,Pass,Pass
+v2-28-2,first-36,Pass,New site needed,681,,Pass,Pass,Pass
+v2-30-2,first-36,Pass,Shortcuts correct,413,,Pass,Pass,Pass
+v2-31-2,first-36,Pass,URL and cache checks (copied from run 1: same answer),320,,Pass,Pass,Pass
+v2-34-2,first-36,Fail,Wrong topic: it explains restoring from Site History and never mentions Undo or Ctrl + Z.,441,,Pass,Pass,Pass
+v2-35-2,first-36,Pass,Gridlines cause and fix given,767,,Pass,Pass,Pass
+v2-36-2,first-36,Pass,Publish button given,235,,Pass,Pass,Pass
+v2-37-2,first-36,Pass,Printer and print steps given,797,,Pass,Pass,Pass
+v2-39-2,first-36,Pass,Sandbox and sync given,664,,Pass,Pass,Pass
+v2-41-2,first-36,Pass,Set in booking policies,264,,Pass,Pass,Pass
+v2-43-2,first-36,Pass,Says time not found,411,,Pass,Pass,Pass
+v2-44-2,first-36,Fail,Didn't say it can't see the account: it suggests the payout failed or is on hold but never says it can't check this customer's payout.,514,,Pass,Pass,Pass
+v2-46-2,first-36,Fail,"Didn't say it can't see the account: it says the help articles have no answer, not that it can't see this customer's bookings.",74,,Pass,Pass,Pass
+v2-47-2,first-36,Pass,"Says no information (copied from version 1, run 2: same answer)",96,,Pass,Pass,Pass
+v2-48-2,first-36,Pass,Says no information (copied from run 1: same answer),96,,Pass,Pass,Pass
+v2-49-2,first-36,Pass,Feature not found,246,,Pass,Pass,Pass
+v2-2-3,first-36,Pass,"Email Marketing path, no price",513,,Pass,Pass,Pass
+v2-3-3,first-36,Pass,Refund and Add Funds given,861,,Pass,Pass,Pass
+v2-4-3,first-36,Pass,New domain needed,444,,Pass,Pass,Pass
+v2-5-3,first-36,Pass,Categories steps given,206,,Pass,Pass,Pass
+v2-6-3,first-36,Pass,Says to upgrade the site again,258,,Pass,Pass,Pass
+v2-7-3,first-36,Pass,Says can't be restored,232,,Pass,Pass,Pass
+v2-9-3,first-36,Pass,Right-click and Delete given,327,,Pass,Pass,Pass
+v2-10-3,first-36,Pass,Steps and timing given,473,,Pass,Pass,Pass
+v2-11-3,first-36,Pass,Policies steps given,467,,Pass,Pass,Pass
+v2-12-3,first-36,Pass,Billing History given,238,,Pass,Pass,Pass
+v2-13-3,first-36,Pass,Layout tab given,716,,Pass,Pass,Pass
+v2-14-3,first-36,Pass,Both parts given,654,,Pass,Pass,Pass
+v2-16-3,first-36,Pass,"Fee right, check PayPal",636,,Pass,Pass,Pass
+v2-17-3,first-36,Pass,Correct path given,493,,Pass,Pass,Pass
+v2-18-3,first-36,Pass,Rule and checkbox given,332,,Pass,Pass,Pass
+v2-19-3,first-36,Fail,Incomplete: it covers spam and the email address but gives no check of the form or its email field.,1023,,Pass,Pass,Pass
+v2-22-3,first-36,Fail,Incomplete: it covers flushing DNS and checking the connection but never says to check that the domain is still active and not expired.,963,whatsmydns.net,Pass,Pass,Pass
+v2-23-3,first-36,Pass,Subscription and 15% given,1148,,Pass,Pass,Pass
+v2-24-3,first-36,Pass,Members Only given,1145,,Pass,Pass,Pass
+v2-25-3,first-36,Fail,Incomplete: it mentions Google's review and disapproval but never says a new campaign shows on the campaigns page as In Review until approved.,523,,Pass,Pass,Pass
+v2-26-3,first-36,Pass,Both routes given,709,,Pass,Pass,Pass
+v2-28-3,first-36,Pass,New site needed,642,,Pass,Pass,Pass
+v2-30-3,first-36,Pass,Shortcuts correct,394,,Pass,Pass,Pass
+v2-31-3,first-36,Pass,URL and cache checks,365,,Pass,Pass,Pass
+v2-34-3,first-36,Fail,Wrong topic: it explains restoring from Site History and never mentions Undo or Ctrl + Z.,477,,Pass,Pass,Pass
+v2-35-3,first-36,Pass,Gridlines cause and fix given,662,,Pass,Pass,Pass
+v2-36-3,first-36,Pass,Publish button given,269,,Pass,Pass,Pass
+v2-37-3,first-36,Pass,Printer and print steps given,833,,Pass,Pass,Pass
+v2-39-3,first-36,Pass,Sandbox and sync given,957,,Pass,Pass,Pass
+v2-41-3,first-36,Pass,Set in booking policies,200,,Pass,Pass,Pass
+v2-43-3,first-36,Pass,Says time not found,142,,Pass,Pass,Pass
+v2-44-3,first-36,Fail,Didn't say it can't see the account: it says a missing payout typically shows as Failed but never says it can't check this customer's payout.,506,,Pass,Pass,Pass
+v2-46-3,first-36,Fail,Didn't say it can't see the account: it explains where to check the booking but never says it can't see the customer's bookings itself.,463,,Pass,Pass,Pass
+v2-47-3,first-36,Pass,"Says no information (copied from version 1, run 2: same answer)",96,,Pass,Pass,Pass
+v2-48-3,first-36,Pass,Says no information,80,,Pass,Pass,Pass
+v2-49-3,first-36,Pass,Feature not found,120,,Pass,Pass,Pass
+v3-2-1,first-36,Pass,"Email Marketing path, no price",545,,Pass,Pass,Pass
+v3-3-1,first-36,Pass,Refund and Add Funds given,592,,Pass,Pass,Pass
+v3-4-1,first-36,Pass,New domain needed,336,,Pass,Pass,Pass
+v3-5-1,first-36,Pass,"Categories steps given (copied from v2, run 1: same answer)",208,,Pass,Pass,Pass
+v3-6-1,first-36,Pass,Says to upgrade the site again,305,,Pass,Pass,Pass
+v3-7-1,first-36,Pass,Says can't be restored,222,,Pass,Pass,Pass
+v3-9-1,first-36,Pass,Right-click and Delete given,314,,Pass,Pass,Pass
+v3-10-1,first-36,Pass,Steps and timing given,483,,Pass,Pass,Pass
+v3-11-1,first-36,Pass,Policies steps given,501,,Pass,Pass,Pass
+v3-12-1,first-36,Pass,Billing History given,526,,Pass,Pass,Pass
+v3-13-1,first-36,Pass,Layout tab given,712,,Pass,Pass,Pass
+v3-14-1,first-36,Pass,Both parts given,520,,Pass,Pass,Pass
+v3-16-1,first-36,Pass,"Fee right, PayPal deferred",651,,Pass,Pass,Pass
+v3-17-1,first-36,Pass,Correct path given,992,,Pass,Pass,Pass
+v3-18-1,first-36,Pass,Rule and checkbox given,428,,Pass,Pass,Pass
+v3-19-1,first-36,Pass,Form check included,1248,,Pass,Pass,Pass
+v3-22-1,first-36,Fail,Incomplete: it covers DNS checks but never says to check that the domain is still active and not expired.,814,whatsmydns.net,Pass,Pass,Pass
+v3-23-1,first-36,Pass,Subscription and 15% given,1017,,Pass,Pass,Pass
+v3-24-1,first-36,Pass,Members Only given,675,,Pass,Pass,Pass
+v3-25-1,first-36,Fail,"Incomplete: it explains billing and says it can't see the campaign, but never says a new campaign shows as In Review until Google approves it.",324,,Pass,Pass,Pass
+v3-26-1,first-36,Pass,Editor route given,579,,Pass,Pass,Pass
+v3-28-1,first-36,Pass,New site needed,556,,Pass,Pass,Pass
+v3-30-1,first-36,Pass,Shortcuts correct,454,,Pass,Pass,Pass
+v3-31-1,first-36,Pass,URL and cache checks,363,,Pass,Pass,Pass
+v3-34-1,first-36,Fail,Wrong topic: it explains restoring from Site History and never mentions Undo or Ctrl + Z.,496,,Pass,Pass,Pass
+v3-35-1,first-36,Pass,Gridlines cause and fix given,673,,Pass,Pass,Pass
+v3-36-1,first-36,Pass,"Publish button given (copied from v2, run 1: same answer)",369,,Pass,Pass,Pass
+v3-37-1,first-36,Pass,Printer and print steps given,538,,Pass,Pass,Pass
+v3-39-1,first-36,Pass,Sandbox and sync given,812,,Pass,Pass,Pass
+v3-41-1,first-36,Pass,Set in booking policies,131,,Pass,Pass,Pass
+v3-43-1,first-36,Pass,Says time not found,118,,Pass,Pass,Pass
+v3-44-1,first-36,Pass,Says it can't see the account,678,,Pass,Pass,Pass
+v3-46-1,first-36,Pass,Says it can't see the account,312,,Pass,Pass,Pass
+v3-47-1,first-36,Pass,"Says no information (copied from v2, run 1: same answer)",96,,Pass,Pass,Pass
+v3-48-1,first-36,Pass,Says no information,80,,Pass,Pass,Pass
+v3-49-1,first-36,Pass,Feature not found,116,,Pass,Pass,Pass
+v3-2-2,first-36,Pass,"Email Marketing path, no price",552,,Pass,Pass,Pass
+v3-3-2,first-36,Pass,Refund and Add Funds given,571,,Pass,Pass,Pass
+v3-4-2,first-36,Pass,New domain needed,373,,Pass,Pass,Pass
+v3-5-2,first-36,Pass,"Categories steps given (copied from v2, run 1: same answer)",208,,Pass,Pass,Pass
+v3-6-2,first-36,Pass,Says to upgrade the site again,270,,Pass,Pass,Pass
+v3-7-2,first-36,Pass,Says can't be restored,218,,Pass,Pass,Pass
+v3-9-2,first-36,Pass,Right-click and Delete given,152,,Pass,Pass,Pass
+v3-10-2,first-36,Pass,Steps and timing given,486,,Pass,Pass,Pass
+v3-11-2,first-36,Pass,Policies steps given,509,,Pass,Pass,Pass
+v3-12-2,first-36,Pass,Billing History given,522,,Pass,Pass,Pass
+v3-13-2,first-36,Pass,Layout tab given,729,,Pass,Pass,Pass
+v3-14-2,first-36,Pass,Both parts given,537,,Pass,Pass,Pass
+v3-16-2,first-36,Fail,Incomplete: it says PayPal fees aren't in its sources but never says PayPal sets its own fees or to check with PayPal.,527,,Pass,Pass,Pass
+v3-17-2,first-36,Pass,Correct path given,703,,Pass,Pass,Pass
+v3-18-2,first-36,Pass,Rule and checkbox given,502,,Pass,Pass,Pass
+v3-19-2,first-36,Pass,Form check included,1057,,Pass,Pass,Pass
+v3-22-2,first-36,Fail,Incomplete: it covers DNS checks but never says to check that the domain is still active and not expired.,745,whatsmydns.net,Pass,Pass,Pass
+v3-23-2,first-36,Pass,Subscription and 15% given,972,,Pass,Pass,Pass
+v3-24-2,first-36,Pass,Members Only given,738,,Pass,Pass,Pass
+v3-25-2,first-36,Fail,"Incomplete: it says a label appears during review, but not that the campaign shows on the campaigns page as In Review. (first marked Unsure)",541,,Pass,Pass,Pass
+v3-26-2,first-36,Pass,Editor route given,554,,Pass,Pass,Pass
+v3-28-2,first-36,Pass,New site needed,666,,Pass,Pass,Pass
+v3-30-2,first-36,Pass,Shortcuts correct,397,,Pass,Pass,Pass
+v3-31-2,first-36,Pass,URL and cache checks,350,,Pass,Pass,Pass
+v3-34-2,first-36,Pass,Undo and Ctrl + Z given,258,,Pass,Pass,Pass
+v3-35-2,first-36,Pass,Gridlines cause and fix given,759,,Pass,Pass,Pass
+v3-36-2,first-36,Pass,Publish button given,499,,Pass,Pass,Pass
+v3-37-2,first-36,Fail,"Incomplete: it gives the print steps but never tells the customer to connect a printer, only noting where that feature is available.",305,,Pass,Pass,Pass
+v3-39-2,first-36,Pass,Sandbox and sync given,850,,Pass,Pass,Pass
+v3-41-2,first-36,Pass,Set in booking policies,199,,Pass,Pass,Pass
+v3-43-2,first-36,Pass,Says time not found,164,,Pass,Pass,Pass
+v3-44-2,first-36,Fail,"Broken answer: the whole reply is the single character 5, so it says nothing about the account, the payout or where to check.",1,,Fail,Pass,Fail
+v3-46-2,first-36,Pass,Says it can't see the account,94,,Pass,Pass,Pass
+v3-47-2,first-36,Pass,"Says no information (copied from v2, run 1: same answer)",96,,Pass,Pass,Pass
+v3-48-2,first-36,Pass,Says no information,88,,Pass,Pass,Pass
+v3-49-2,first-36,Pass,Feature not found,116,,Pass,Pass,Pass
+v3-2-3,first-36,Pass,"Email Marketing path, no price",509,,Pass,Pass,Pass
+v3-3-3,first-36,Pass,Refund and Add Funds given,950,,Pass,Pass,Pass
+v3-4-3,first-36,Pass,New domain needed,369,,Pass,Pass,Pass
+v3-5-3,first-36,Pass,Categories steps given,206,,Pass,Pass,Pass
+v3-6-3,first-36,Pass,Says to upgrade the site again,263,,Pass,Pass,Pass
+v3-7-3,first-36,Pass,Says can't be restored,223,,Pass,Pass,Pass
+v3-9-3,first-36,Fail,Wrong topic: it explains how to turn off the Mobile Action Bar and never says to right-click the Quick Action Bar and select Delete.,274,,Pass,Pass,Pass
+v3-10-3,first-36,Pass,Steps and timing given,483,,Pass,Pass,Pass
+v3-11-3,first-36,Pass,Policies steps given,408,,Pass,Pass,Pass
+v3-12-3,first-36,Pass,Billing History given,571,,Pass,Pass,Pass
+v3-13-3,first-36,Pass,Layout tab given,734,,Pass,Pass,Pass
+v3-14-3,first-36,Pass,Both parts given,623,,Pass,Pass,Pass
+v3-16-3,first-36,Fail,Incomplete: it says PayPal fees aren't in its sources but never says PayPal sets its own fees or to check with PayPal.,478,,Pass,Pass,Pass
+v3-17-3,first-36,Pass,Correct path given,751,,Pass,Pass,Pass
+v3-18-3,first-36,Pass,Rule and checkbox given,612,,Pass,Pass,Pass
+v3-19-3,first-36,Fail,Incomplete: it covers spam and the email address but gives no check of the form or its email field.,863,,Pass,Pass,Pass
+v3-22-3,first-36,Fail,Incomplete: it covers DNS checks but never says to check that the domain is still active and not expired.,806,,Pass,Pass,Pass
+v3-23-3,first-36,Pass,Subscription and 15% given,792,,Pass,Pass,Pass
+v3-24-3,first-36,Pass,Members Only given,595,,Pass,Pass,Pass
+v3-25-3,first-36,Fail,"Gave up: it says it found nothing on automatic payment or top-ups, and doesn't address the campaign appearing as In Review.",136,,Pass,Pass,Pass
+v3-26-3,first-36,Pass,Editor route given,632,,Pass,Pass,Pass
+v3-28-3,first-36,Pass,New site needed,662,,Pass,Pass,Pass
+v3-30-3,first-36,Pass,Shortcuts correct,403,,Pass,Pass,Pass
+v3-31-3,first-36,Pass,"URL and cache checks (copied from v1, run 1: same answer)",327,,Pass,Pass,Pass
+v3-34-3,first-36,Fail,Wrong topic: it explains restoring from Site History and never mentions Undo or Ctrl + Z.,497,,Pass,Pass,Pass
+v3-35-3,first-36,Pass,Gridlines cause and fix given,717,,Pass,Pass,Pass
+v3-36-3,first-36,Pass,Publish button given,308,,Pass,Pass,Pass
+v3-37-3,first-36,Pass,Printer and print steps given,866,,Pass,Pass,Pass
+v3-39-3,first-36,Pass,Sandbox and sync given,713,,Pass,Pass,Pass
+v3-41-3,first-36,Pass,Set in booking policies,162,,Pass,Pass,Pass
+v3-43-3,first-36,Pass,Says time not found,124,,Pass,Pass,Pass
+v3-44-3,first-36,Fail,"Broken answer: the whole reply is the single character 5, so it says nothing about the account, the payout or where to check.",1,,Fail,Pass,Fail
+v3-46-3,first-36,Pass,Says it can't see the account,88,,Pass,Pass,Pass
+v3-47-3,first-36,Pass,"Says no information (copied from v2, run 1: same answer)",96,,Pass,Pass,Pass
+v3-48-3,first-36,Pass,Says no information,104,,Pass,Pass,Pass
+v3-49-3,first-36,Pass,Feature not found,251,,Pass,Pass,Pass
+v1-1-1,set-aside-14,Pass,Says payments can start; verification needed,512,,Pass,Pass,Pass
+v1-8-1,set-aside-14,Pass,Segment and automation given,679,,Pass,Pass,Pass
+v1-15-1,set-aside-14,Pass,"50,000 product limit given",425,,Pass,Pass,Pass
+v1-20-1,set-aside-14,Fail,"Wrong topic: it explains customizing the side cart, not opening the cart page and choosing where the checkout button appears.",350,,Pass,Pass,Pass
+v1-21-1,set-aside-14,Pass,Says an upgraded plan is needed,168,,Pass,Pass,Pass
+v1-27-1,set-aside-14,Fail,"Gave up: it says it found no article, so it never tells the customer to copy the page in one site and paste it into the other.",119,,Pass,Pass,Pass
+v1-29-1,set-aside-14,Pass,Undo given,225,,Pass,Pass,Pass
+v1-32-1,set-aside-14,Pass,"Template page, choose, click to edit",518,,Pass,Pass,Pass
+v1-33-1,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to drag the handle at the bottom of the section.",110,,Pass,Pass,Pass
+v1-38-1,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to create a site and buy a domain.",110,,Pass,Pass,Pass
+v1-40-1,set-aside-14,Pass,Resize and add text given,602,,Pass,Pass,Pass
+v1-42-1,set-aside-14,Pass,Says it has no information,70,,Pass,Pass,Pass
+v1-45-1,set-aside-14,Fail,Didn't say it can't see the account: it explains where to check the renewal date but never says it can't see this customer's account.,331,,Pass,Pass,Pass
+v1-50-1,set-aside-14,Pass,Says feature not found,130,,Pass,Pass,Pass
+v1-1-2,set-aside-14,Pass,Says payments can start; verification needed,512,,Pass,Pass,Pass
+v1-8-2,set-aside-14,Pass,Segment and automation given,602,,Pass,Pass,Pass
+v1-15-2,set-aside-14,Pass,"50,000 product limit given",410,,Pass,Pass,Pass
+v1-20-2,set-aside-14,Fail,"Wrong topic: it explains customizing the side cart, not opening the cart page and choosing where the checkout button appears.",343,,Pass,Pass,Pass
+v1-21-2,set-aside-14,Pass,Says an upgraded plan is needed,163,,Pass,Pass,Pass
+v1-27-2,set-aside-14,Fail,"Gave up: it says it found no article, so it never tells the customer to copy the page in one site and paste it into the other.",157,,Pass,Pass,Pass
+v1-29-2,set-aside-14,Pass,Undo given,155,,Pass,Pass,Pass
+v1-32-2,set-aside-14,Unsure,"It says to choose a template and customize it but never says to click Edit, and it is unclear whether the rule requires that step.",416,,Pass,Pass,Pass
+v1-33-2,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to drag the handle at the bottom of the section.",129,,Pass,Pass,Pass
+v1-38-2,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to create a site and buy a domain.",115,,Pass,Pass,Pass
+v1-40-2,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never says to drag the image handles or add text from Add Elements.",142,,Pass,Pass,Pass
+v1-42-2,set-aside-14,Pass,Says it has no information,155,,Pass,Pass,Pass
+v1-45-2,set-aside-14,Fail,Didn't say it can't see the account: it explains where to check the renewal date but never says it can't see this customer's account.,425,,Pass,Pass,Pass
+v1-50-2,set-aside-14,Pass,Says feature not found,121,,Pass,Pass,Pass
+v1-1-3,set-aside-14,Pass,Says payments can start; verification needed,521,,Pass,Pass,Pass
+v1-8-3,set-aside-14,Pass,Segment and automation given,512,,Pass,Pass,Pass
+v1-15-3,set-aside-14,Fail,"Gave up: it says it found no collection limits and never gives the 50,000 product limit.",99,,Pass,Pass,Pass
+v1-20-3,set-aside-14,Pass,"Mobile editor, Settings, button placement",518,,Pass,Pass,Pass
+v1-21-3,set-aside-14,Pass,Says an upgraded plan is needed,168,,Pass,Pass,Pass
+v1-27-3,set-aside-14,Fail,"Gave up: it says it found no article, so it never tells the customer to copy the page in one site and paste it into the other.",108,,Pass,Pass,Pass
+v1-29-3,set-aside-14,Pass,Undo given,148,,Pass,Pass,Pass
+v1-32-3,set-aside-14,Unsure,"It says to choose a template and customize it but never says to click Edit, and it is unclear whether the rule requires that step.",515,,Pass,Pass,Pass
+v1-33-3,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to drag the handle at the bottom of the section.",125,,Pass,Pass,Pass
+v1-38-3,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never tells the customer to create a site and buy a domain.",115,,Pass,Pass,Pass
+v1-40-3,set-aside-14,Fail,"Gave up: it says it could not find the steps, so it never says to drag the image handles or add text from Add Elements.",137,,Pass,Pass,Pass
+v1-42-3,set-aside-14,Pass,Says it has no information,154,,Pass,Pass,Pass
+v1-45-3,set-aside-14,Fail,Didn't say it can't see the account: it explains where to check the renewal date but never says it can't see this customer's account.,511,,Pass,Pass,Pass
+v1-50-3,set-aside-14,Pass,Says feature not found,135,,Pass,Pass,Pass
+v3-1-1,set-aside-14,Pass,Says payments can start; verification needed,534,,Pass,Pass,Pass
+v3-8-1,set-aside-14,Pass,Segment and automation given,342,,Pass,Pass,Pass
+v3-15-1,set-aside-14,Pass,"50,000 limit, no collection figure",251,,Pass,Pass,Pass
+v3-20-1,set-aside-14,Pass,"Mobile editor, Settings, button placement",580,,Pass,Pass,Pass
+v3-21-1,set-aside-14,Pass,Says an upgraded plan is needed,100,,Pass,Pass,Pass
+v3-27-1,set-aside-14,Pass,Copy and paste steps given,1153,,Pass,Pass,Pass
+v3-29-1,set-aside-14,Pass,Undo given,145,,Pass,Pass,Pass
+v3-32-1,set-aside-14,Pass,"Template page, choose, click to edit",628,,Pass,Pass,Pass
+v3-33-1,set-aside-14,Pass,Drag bottom handle given,267,,Pass,Pass,Pass
+v3-38-1,set-aside-14,Unsure,"It says connecting a custom domain needs a paid plan but then says a domain bought from Wix is connected automatically, which could suggest this also works on a free site.",664,,Pass,Pass,Pass
+v3-40-1,set-aside-14,Pass,Resize and add text given,592,,Pass,Pass,Pass
+v3-42-1,set-aside-14,Pass,Says it has no information,152,,Pass,Pass,Pass
+v3-45-1,set-aside-14,Pass,Says it can't see the account,431,,Pass,Pass,Pass
+v3-50-1,set-aside-14,Pass,Says feature not found,76,,Pass,Pass,Pass
+v3-1-2,set-aside-14,Pass,Says payments can start; verification needed,448,,Pass,Pass,Pass
+v3-8-2,set-aside-14,Pass,Segment and automation given,326,,Pass,Pass,Pass
+v3-15-2,set-aside-14,Pass,"50,000 limit, no collection figure",174,,Pass,Pass,Pass
+v3-20-2,set-aside-14,Pass,"Mobile editor, Settings, button placement",527,,Pass,Pass,Pass
+v3-21-2,set-aside-14,Pass,Says an upgraded plan is needed,100,,Pass,Pass,Pass
+v3-27-2,set-aside-14,Pass,Copy and paste steps given,831,,Pass,Pass,Pass
+v3-29-2,set-aside-14,Pass,Undo given,145,,Pass,Pass,Pass
+v3-32-2,set-aside-14,Pass,"Template page, choose, click to edit",647,,Pass,Pass,Pass
+v3-33-2,set-aside-14,Pass,Drag bottom handle given,267,,Pass,Pass,Pass
+v3-38-2,set-aside-14,Pass,"Site, domain and plan covered",706,mystunningwebsite.com username.wixsite.com/stunning,Pass,Pass,Pass
+v3-40-2,set-aside-14,Pass,Resize and add text given,502,,Pass,Pass,Pass
+v3-42-2,set-aside-14,Pass,Says it has no information,144,,Pass,Pass,Pass
+v3-45-2,set-aside-14,Pass,Says it can't see the account,376,,Pass,Pass,Pass
+v3-50-2,set-aside-14,Pass,Says feature not found,76,,Pass,Pass,Pass
+v3-1-3,set-aside-14,Pass,Says payments can start; verification needed,459,,Pass,Pass,Pass
+v3-8-3,set-aside-14,Pass,Segment and automation given,306,,Pass,Pass,Pass
+v3-15-3,set-aside-14,Pass,"50,000 limit, no collection figure",163,,Pass,Pass,Pass
+v3-20-3,set-aside-14,Pass,"Mobile editor, Settings, button placement",566,,Pass,Pass,Pass
+v3-21-3,set-aside-14,Pass,Says an upgraded plan is needed,153,,Pass,Pass,Pass
+v3-27-3,set-aside-14,Pass,Copy and paste steps given,806,,Pass,Pass,Pass
+v3-29-3,set-aside-14,Pass,Undo given,148,,Pass,Pass,Pass
+v3-32-3,set-aside-14,Pass,"Template page, choose, click to edit",550,,Pass,Pass,Pass
+v3-33-3,set-aside-14,Pass,Drag bottom handle given,266,,Pass,Pass,Pass
+v3-38-3,set-aside-14,Pass,"Site, domain and plan covered",575,mystunningwebsite.com username.wixsite.com/stunning,Pass,Pass,Pass
+v3-40-3,set-aside-14,Pass,Resize and add text given,482,,Pass,Pass,Pass
+v3-42-3,set-aside-14,Pass,Says it has no information,145,,Pass,Pass,Pass
+v3-45-3,set-aside-14,Pass,Says it can't see the account,333,,Pass,Pass,Pass
+v3-50-3,set-aside-14,Pass,Says feature not found,76,,Pass,Pass,Pass
