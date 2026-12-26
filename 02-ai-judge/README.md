@@ -1,5 +1,7 @@
 # Testing an AI judge against my own marks
 
+This is the code and data behind my post [My AI judge caught every wrong answer, and some right ones too](https://lydiazhigmitova.substack.com/p/my-ai-judge-caught-every-wrong-answer).
+
 In [the first test](../01-rag-support-agent), I marked 408 answers from a support agent by hand. Here I checked which of the wrong ones simple code can catch, and which an AI judge can catch.
 
 The judge gets the question, the rule for a correct answer and the agent's answer. It never sees my mark.
